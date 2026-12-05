@@ -81,6 +81,8 @@
   --input: oklch(0.24 0.012 60 / 18%);
   --ring: oklch(0.24 0.012 60);
   --radius: 0.625rem;
+  --bezel: 0px;
+  --gutter: 0.75rem;
 }
 
 /* Motion: state changes (hover, toggle, tab) take 150ms, overlays 200ms, on
