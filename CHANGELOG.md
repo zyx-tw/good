@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.0](https://github.com/zyx-tw/good/compare/v0.0.1...v0.1.0) (2026-12-20)
+
+
+### Features
+
+* **layout:** the zyx.tw frame standard from ui.zyx.tw ([#14](https://github.com/zyx-tw/good/issues/14)) ([5082d97](https://github.com/zyx-tw/good/commit/5082d979a23fe396de7749273d17db697cf2d5d9))
+
+
+### Bug fixes
+
+* **deps:** upgrade next to 16.5.3 ([#12](https://github.com/zyx-tw/good/issues/12)) ([1aedb06](https://github.com/zyx-tw/good/commit/1aedb0687bb91e24887f5a141e7e8591ce909725))
+
 ## [0.0.1](https://github.com/zyx-tw/good/compare/v0.0.1...v0.0.1) (2026-12-10)
 
 
